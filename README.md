@@ -4,8 +4,8 @@ An unofficial UX case study and working prototype that rebuilds Microsoft Design
 
 By **Saaliq Maqbool** and **Faizan**, equal partners. December 2026.
 
-- **Case study:** https://saaliqmaqbool.github.io/microsoft-designer/
-- **Prototype:** https://saaliqmaqbool.github.io/microsoft-designer/prototype/
+- **Case study:** https://microsoft-designer-redesign.vercel.app/
+- **Prototype:** https://microsoft-designer-redesign.vercel.app/prototype/
 
 ## What's here
 
