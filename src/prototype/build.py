@@ -1,0 +1,11 @@
+import json,re
+ic=json.load(open('/home/claude/fl/icons.json'))
+s=open('/home/claude/v5/app.tpl.html').read()
+s=s.replace('/*FONTSCSS*/',open('/home/claude/fonts/fonts.css').read()+open('/home/claude/v5/fonts.extra.css').read())
+s=s.replace('/*POSTERCSS*/',open('/home/claude/v5/posters.css').read())
+s=s.replace('/*POSTERJS*/',open('/home/claude/v5/posters.js').read())
+s=s.replace('/*STUDIOJS*/',open('/home/claude/v5/studio.js').read()+'\n'+open('/home/claude/v5/tpl.extra.js').read()+'\n'+open('/home/claude/v5/ms.js').read())
+s=s.replace('/*STUDIOCSS*/',open('/home/claude/v5/studio.css').read()+open('/home/claude/v5/ms.css').read())
+s=s.replace('/*ICONS*/',json.dumps(ic))
+s=re.sub(r'\{\{(\w+)\}\}',lambda m:'<svg class="i" viewBox="0 0 20 20" aria-hidden="true">'+ic[m.group(1)]+'</svg>',s)
+open('/home/claude/v5/index.html','w').write(s)
