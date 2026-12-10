@@ -1,0 +1,26 @@
+Behance upload order
+Settings: background #FAFAFA, spacing between modules 0. Upload every file as an image module at full width.
+JPGs are 2800px wide (Behance shows them at 1400px and serves the full 2800px in the lightbox). GIFs are 1400px wide.
+
+Cover: 00-cover-1616x1264.jpg (crop box = full image). 00-cover-808x632.jpg is the same cover at 1x.
+
+01-title-and-summary.jpg
+02-before-after.gif
+03-overview.gif
+04-problem.jpg
+05-research.jpg
+06-what-we-killed.jpg
+07-decision-1.jpg
+08-decision-1-previews-and-resize.gif
+09-preview-cost-model.jpg
+10-decision-2-when-ai-fails.jpg
+11-decision-2-when-ai-fails.gif
+12-hax-and-c2pa.jpg
+13-decision-3-workspace.jpg
+14-system-craft.jpg
+15-accessibility.jpg
+16-proof.jpg
+17-open-questions.jpg
+18-closer.jpg
+
+Project description: paste the case study and prototype links.
