@@ -23,4 +23,4 @@ Cover: 00-cover-1616x1264.jpg (808x632 is the same at 1x).
 17-open-questions.jpg
 18-closer.jpg
 
-Project description: add the live prototype link.
+Project description: add the live prototype link, https://microsoftdesigner-portfolio-da15.vercel.app/prototype/
