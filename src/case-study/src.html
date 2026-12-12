@@ -340,9 +340,7 @@ tr.us td{color:var(--ink)}tr.us td:first-child{color:var(--ind)}
  table{min-width:640px}
 }
 
-@font-face{font-family:'Caveat';font-weight:700;font-display:swap;src:url(fonts/caveat-700.woff2) format('woff2')}
-@font-face{font-family:'Caveat';font-weight:400;font-display:swap;src:url(fonts/caveat-400.woff2) format('woff2')}
-.hand{font-family:'Caveat',cursive;font-weight:700;letter-spacing:0}
+.hand{font-family:var(--body);font-weight:700;letter-spacing:0}
 .hl{position:relative;display:inline-block;white-space:nowrap}
 .hl>svg.rs{position:absolute;left:-8%;top:-14%;width:116%;height:128%;overflow:visible;pointer-events:none}
 .hl[data-h=under]>svg.rs{top:78%;height:30%;left:-2%;width:104%}
@@ -363,12 +361,12 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 .note b{font:600 17px/1.2 var(--disp);letter-spacing:-.01em}
 .note q{font:400 15px/1.4 var(--ser);quotes:"“" "”"}
 .note .src{font-size:12px;color:rgba(0,0,0,.55)}
-.note .fx{display:flex;align-items:center;gap:6px;margin-top:4px;font:700 19px/1.1 'Caveat',cursive;color:#1b1a3a}
+.note .fx{display:flex;align-items:center;gap:6px;margin-top:4px;font:700 19px/1.1 var(--body);color:#1b1a3a}
 .note .fx svg.rs{flex:none;width:28px;height:16px;--rc:#1b1a3a}.note .fx svg.rs path{stroke-width:2}
 .bfoot{margin:6px 0 0;font-size:22px;color:var(--t2);text-align:center}
 @media (max-width:900px){.board{margin:28px -16px 0;padding:20px 14px}.bgrid{grid-template-columns:1fr;gap:8px}.bsrc{text-align:left}.bn{font-size:26px}}
 .hwrap{position:relative}
-.hn{position:absolute;z-index:4;max-width:220px;padding:2px 4px;font:700 22px/1.05 'Caveat',cursive;color:#1b1a3a;opacity:0;transform:translateY(6px);transition:opacity .5s .5s,transform .5s .5s}
+.hn{position:absolute;z-index:4;max-width:220px;padding:2px 4px;font:700 22px/1.05 var(--body);color:#1b1a3a;opacity:0;transform:translateY(6px);transition:opacity .5s .5s,transform .5s .5s}
 .drawn .hn,.hn.on{opacity:1;transform:none}
 .hn svg.rs{position:absolute;overflow:visible;pointer-events:none;--rc:#1b1a3a}
 .hn i{font-style:normal;background:rgba(255,255,255,.82);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 4px;border-radius:3px}
@@ -402,7 +400,7 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 @media(max-width:760px){.qs{grid-template-columns:1fr}}
 .v12{display:flex;align-items:center;gap:22px;margin:26px 0 28px;padding:24px;background:#F3F3F6;border-radius:6px}
 .vv{position:relative;flex:1;display:flex;gap:8px;height:150px;padding:12px;background:#fff;border-radius:6px;box-shadow:0 8px 20px -14px rgba(0,0,0,.35)}
-.vt{position:absolute;top:-10px;left:-8px;font:700 22px 'Caveat',cursive;color:var(--org);background:#fff;padding:0 6px;border-radius:4px}.vt.n{color:var(--ind)}
+.vt{position:absolute;top:-10px;left:-8px;font:700 22px var(--body);color:var(--org);background:#fff;padding:0 6px;border-radius:4px}.vt.n{color:var(--ind)}
 .vs{display:flex;flex-direction:column;gap:6px;width:22px}.vs i{display:block;height:11px;border-radius:3px;background:#C9C7D6}
 .vm{flex:1;display:flex;flex-direction:column;gap:8px;position:relative}
 .vstep{display:flex;gap:6px}.vstep b{flex:1;height:8px;border-radius:9px;background:#C9C7D6}
@@ -412,7 +410,7 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 .vv:first-child{filter:grayscale(.2)}.vv:first-child::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(242,92,31,.55) 50%,transparent calc(50% + 1px))}
 .vbar{display:flex;gap:5px}.vbar b{flex:1;height:18px;border-radius:5px;background:color-mix(in srgb,var(--c) 16%,#fff);box-shadow:inset 0 -2px 0 var(--c)}
 .vgrid{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.vgrid i{border-radius:4px;background:linear-gradient(135deg,#C9C2F2,#FFD38A)}
-.varr{font:700 28px 'Caveat',cursive;color:var(--ink)}
+.varr{font:700 28px var(--body);color:var(--ink)}
 @media(max-width:700px){.v12{flex-direction:column;padding:16px}.vv{width:100%}.varr{transform:rotate(90deg)}}
 .fork{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 18px}
 .fo{padding:18px 20px;border-radius:6px;font-size:14.5px;line-height:1.45;color:var(--t2)}
@@ -423,7 +421,7 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 @media(max-width:700px){.fork{grid-template-columns:1fr}}
 .dl{margin:0;padding-left:20px;font-size:16px;line-height:1.6;color:var(--t2)}.dl li{margin:4px 0}
 .econ{margin:8px 0 0;padding:26px 28px;background:#15132E;color:#fff;border-radius:6px}
-.ech{display:block;font:700 24px 'Caveat',cursive;color:#FFC59E;margin-bottom:12px}
+.ech{display:block;font:700 24px var(--body);color:#FFC59E;margin-bottom:12px}
 .ece{margin:0 0 10px;font:500 17px/1.5 var(--mono,ui-monospace),monospace;font-family:ui-monospace,'Cascadia Code',Menlo,monospace;font-size:15.5px}
 .ece b{color:#B8B2FF;font-weight:600}.ece.ecv b{color:#FFC59E}
 .ecn{margin:14px 0 0;font-size:14px;line-height:1.55;color:#C8C6DA}
@@ -440,7 +438,7 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 .craft figcaption{padding:12px 14px 14px;font-size:13.5px;line-height:1.4;color:var(--t2)}.craft figcaption b{display:block;font:600 16px var(--disp);color:var(--ink);margin-bottom:2px}
 @media(max-width:900px){.craft{grid-template-columns:1fr 1fr}}
 .bench{margin-top:28px;padding:24px 26px;border:1.5px dashed rgba(21,19,46,.3);border-radius:8px;background:#fff}
-.bh2{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.bh2 span{font:700 24px 'Caveat',cursive;color:var(--ind)}.bh2 b{font-size:13px;color:var(--t2);font-weight:600}
+.bh2{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.bh2 span{font:700 24px var(--body);color:var(--ind)}.bh2 b{font-size:13px;color:var(--t2);font-weight:600}
 .bench p{margin:0 0 14px;font-size:15px;color:var(--t2)}
 .bench table{width:100%;border-collapse:collapse;font-size:14px}.bench th,.bench td{text-align:left;padding:10px 8px;border-top:1px solid rgba(21,19,46,.1)}.bench th{font-size:12px;color:var(--t3);font-weight:600}
 .bench .tbd{color:var(--t3);font-style:normal;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(21,19,46,.04) 6px 12px)}
@@ -448,6 +446,29 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 .unk>div>div:first-child h3{margin-bottom:0}
 .url{font-size:15px;color:var(--t2)}
 @media(max-width:640px){#measures table{min-width:0!important;width:100%}#measures thead{display:none}#measures .tw tr{display:block;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.1)}#measures .tw td{display:block;padding:0!important;border:0!important}#measures .tw td:first-child{font-weight:600}}
+
+/* typeset pass: no script, no sticky notes */
+.hand{font-family:var(--body);font-weight:600;letter-spacing:-.01em}
+.board svg.rs,.hl>svg.rs{display:none}
+.board{background:#F1F1F4;border-radius:20px;padding:32px 32px 26px}
+.bn{font:600 24px/1.2 var(--disp);letter-spacing:-.02em;color:var(--ink)}.bn .hl{color:var(--ind);padding:0}
+.bcol h4{display:flex;align-items:center;gap:8px;margin:0 0 12px;font:600 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.bcol h4::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--cc,#E8B500)}
+.bcol:nth-child(2) h4{--cc:#2F7BEA}.bcol:nth-child(3) h4{--cc:#7B61FF}
+.note{transform:none;background:#fff;border-radius:14px;padding:18px 18px 16px;margin-bottom:12px;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);gap:7px}
+.note:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(0,0,0,.08),0 12px 24px -16px rgba(30,24,90,.35)}
+.note em{align-self:flex-start;font:600 11px/1 var(--body);color:var(--ink);background:var(--nc);padding:4px 7px;border-radius:6px;letter-spacing:.02em}
+.note b{font:600 16px/1.25 var(--disp)}
+.note q{font:400 14.5px/1.45 var(--ser);color:var(--t2)}
+.note .src{font-size:12px;color:var(--t3)}
+.note .fx{display:block;margin-top:6px;padding-top:11px;border-top:1px solid rgba(0,0,0,.07);font:600 13.5px/1.4 var(--body);color:var(--ind)}
+.note .fx::before{content:"→ ";font-weight:500}
+.bfoot{font:500 15px/1.5 var(--body);color:var(--t2);margin-top:12px}
+.vt{top:-11px;left:-6px;font:600 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--org);padding:5px 8px;border-radius:6px}.vt.n{color:#fff;background:var(--ind)}
+.varr{font:400 26px/1 var(--body);color:var(--t3)}
+.ech{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#FFC59E;margin-bottom:14px}
+.bh2 span{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ind)}
+@media (max-width:900px){.board{padding:20px 14px;border-radius:16px}.bn{font-size:20px}}
 </style>
 </head>
 <body class="no-js">
@@ -516,7 +537,7 @@ svg.rs path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);tra
 
  <section class="band rv" style="--bc:#15132E;--nc:#1F1C40;--kc:#fff" aria-labelledby="b02"><svg class="gd2" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="80" x2="1440" y2="80"/><line x1="120" y1="0" x2="120" y2="600"/><line x1="1320" y1="0" x2="1320" y2="600"/><rect x="116" y="76" width="8" height="8"/><rect x="1316" y="76" width="8" height="8"/></svg><span class="num" aria-hidden="true">02</span><div class="w"><small>Research</small><h2 id="b02">People aren’t asking for more AI</h2><p class="bl">They’re asking to stop paying for results they didn’t want.</p></div></section>
  <div class="w"><div class="col"><section id="evidence">
-  <div class="board rv" id="board"><div class="bhd"><span class="hand bn"><span class="hl" data-h="circle">9</span> problems kept coming up, in 3 clusters</span></div><div class="bgrid"><div class="bcol"><h4 class="hand"><span class="hl" data-h="under">Money</span></h4><article class="note" style="--r:-1.4deg;--nc:#FFE58A"><i class="tape" aria-hidden="true"></i><em>01</em><b>Paying for failures</b><q>All it gives me is a white and plain output.</q><span class="src">Google Play review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A failed preview costs nothing</span></article><article class="note" style="--r:1.1deg;--nc:#FFE58A"><i class="tape" aria-hidden="true"></i><em>02</em><b>No way to say no</b><q>There’s no option to edit or to accept/reject.</q><span class="src">Google Play review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>Previews are free, you pay to keep</span></article><article class="note" style="--r:-.6deg;--nc:#FFE58A"><i class="tape" aria-hidden="true"></i><em>03</em><b>A balance you can’t see</b><q>This number is not displayed in Microsoft Designer.</q><span class="src">r/imagecreator, Reddit</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A credit meter and a price on every paid button</span></article></div><div class="bcol"><h4 class="hand"><span class="hl" data-h="under">Reliability</span></h4><article class="note" style="--r:.9deg;--nc:#CFE5FF"><i class="tape" aria-hidden="true"></i><em>04</em><b>“Try again later” for days</b><q>This feature is very popular right now ... try again later.</q><span class="src">Microsoft Q&amp;A</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A queue line with your place and the wait</span></article><article class="note" style="--r:-1.2deg;--nc:#CFE5FF"><i class="tape" aria-hidden="true"></i><em>05</em><b>Safe words blocked</b><q>Good when it actually generates an image which is about 1 in 10.</q><span class="src">Google Play review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A warning before you generate, with a safer swap</span></article><article class="note" style="--r:.5deg;--nc:#CFE5FF"><i class="tape" aria-hidden="true"></i><em>06</em><b>Square every time</b><q>…always creating square even if set to landscape or portrait.</q><span class="src">r/microsoft, Reddit</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>The size is locked, and you pick 1, 2 or 4</span></article></div><div class="bcol"><h4 class="hand"><span class="hl" data-h="under">Trust</span></h4><article class="note" style="--r:1.3deg;--nc:#E3DDFF"><i class="tape" aria-hidden="true"></i><em>07</em><b>Tools gone overnight</b><q>Microsoft quietly removed the AI-powered brush removal tool.</q><span class="src">Windows Central</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>The erase brush is back, and Help lists every change</span></article><article class="note" style="--r:-.8deg;--nc:#E3DDFF"><i class="tape" aria-hidden="true"></i><em>08</em><b>The look changed</b><q>The latest update uses a different creator than Dall-E 3.</q><span class="src">App Store review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A Classic look next to the current model</span></article><article class="note" style="--r:.7deg;--nc:#E3DDFF"><i class="tape" aria-hidden="true"></i><em>09</em><b>Work that didn’t save</b><q>…projects aren’t being saved to onedrive anymore.</q><span class="src">Microsoft Q&amp;A</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>Versions, a device copy and a library</span></article></div></div><p class="hand bfoot">Rule we held ourselves to: build only what at least one real person asked for.</p></div>
+  <div class="board rv" id="board"><div class="bhd"><span class="hand bn"><span class="hl" data-h="circle">9</span> problems kept coming up, in 3 clusters</span></div><div class="bgrid"><div class="bcol"><h4 class="hand"><span class="hl" data-h="under">Money</span></h4><article class="note" style="--r:-1.4deg;--nc:#FFE58A"><em>01</em><b>Paying for failures</b><q>All it gives me is a white and plain output.</q><span class="src">Google Play review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A failed preview costs nothing</span></article><article class="note" style="--r:1.1deg;--nc:#FFE58A"><em>02</em><b>No way to say no</b><q>There’s no option to edit or to accept/reject.</q><span class="src">Google Play review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>Previews are free, you pay to keep</span></article><article class="note" style="--r:-.6deg;--nc:#FFE58A"><em>03</em><b>A balance you can’t see</b><q>This number is not displayed in Microsoft Designer.</q><span class="src">r/imagecreator, Reddit</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A credit meter and a price on every paid button</span></article></div><div class="bcol"><h4 class="hand"><span class="hl" data-h="under">Reliability</span></h4><article class="note" style="--r:.9deg;--nc:#CFE5FF"><em>04</em><b>“Try again later” for days</b><q>This feature is very popular right now ... try again later.</q><span class="src">Microsoft Q&amp;A</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A queue line with your place and the wait</span></article><article class="note" style="--r:-1.2deg;--nc:#CFE5FF"><em>05</em><b>Safe words blocked</b><q>Good when it actually generates an image which is about 1 in 10.</q><span class="src">Google Play review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A warning before you generate, with a safer swap</span></article><article class="note" style="--r:.5deg;--nc:#CFE5FF"><em>06</em><b>Square every time</b><q>…always creating square even if set to landscape or portrait.</q><span class="src">r/microsoft, Reddit</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>The size is locked, and you pick 1, 2 or 4</span></article></div><div class="bcol"><h4 class="hand"><span class="hl" data-h="under">Trust</span></h4><article class="note" style="--r:1.3deg;--nc:#E3DDFF"><em>07</em><b>Tools gone overnight</b><q>Microsoft quietly removed the AI-powered brush removal tool.</q><span class="src">Windows Central</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>The erase brush is back, and Help lists every change</span></article><article class="note" style="--r:-.8deg;--nc:#E3DDFF"><em>08</em><b>The look changed</b><q>The latest update uses a different creator than Dall-E&nbsp;3.</q><span class="src">App Store review</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>A Classic look next to the current model</span></article><article class="note" style="--r:.7deg;--nc:#E3DDFF"><em>09</em><b>Work that didn’t save</b><q>…projects aren’t being saved to onedrive anymore.</q><span class="src">Microsoft Q&amp;A</span><span class="fx"><svg class="rs" data-k="arrow" aria-hidden="true"></svg>Versions, a device copy and a library</span></article></div></div><p class="hand bfoot">Rule we held ourselves to: build only what at least one real person asked for.</p></div>
   <p class="cap" style="margin-top:14px">Desk research, December 2026. Signals to test, not proof yet.</p>
  </section></div></div>
 

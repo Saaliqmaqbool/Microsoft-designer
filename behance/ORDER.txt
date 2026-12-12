@@ -1,8 +1,8 @@
 Behance upload order
 Settings: background #FAFAFA, spacing between modules 0. Upload every file as an image module at full width.
-JPGs are 2800px wide (Behance shows them at 1400px and serves the full 2800px in the lightbox). GIFs are 1400px wide.
+JPGs are 2800px wide: Behance shows them at 1400px and serves 2800px in the lightbox. GIFs are 1400px, 12fps, all under Behance's 50MB limit.
 
-Cover: 00-cover-1616x1264.jpg. 00-cover-808x632.jpg is the same cover at 1x.
+Cover: 00-cover-1616x1264.jpg (808x632 is the same at 1x).
 
 01-title-and-summary.jpg
 02-before-after.gif
@@ -23,4 +23,4 @@ Cover: 00-cover-1616x1264.jpg. 00-cover-808x632.jpg is the same cover at 1x.
 17-open-questions.jpg
 18-closer.jpg
 
-Project description: add the live prototype link, https://microsoft-designer-redesign.vercel.app/prototype/
+Project description: add the live prototype link.
